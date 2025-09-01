@@ -1,0 +1,12 @@
+{
+	title: "盔甲精通",
+	icon: {
+		id: "draconicevolution:draconic_chest",
+		tag: {
+			Energy: 16000000
+		}
+	},
+	always_invisible: false,
+	group: 0,
+	default_quest_shape: ""
+}

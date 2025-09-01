@@ -1,0 +1,7 @@
+{
+	title: "工具精通",
+	icon: "ic2:forge_hammer",
+	always_invisible: false,
+	group: 0,
+	default_quest_shape: ""
+}

@@ -1,0 +1,16 @@
+{
+	title: "魔法专精",
+	icon: "thaumcraft:centrifuge",
+	x: -9.0d,
+	y: 0.0d,
+	shape: "rsquare",
+	description: "完成魔法专精章节",
+	dependencies: [
+		"d30e83cb"
+	],
+	rewards: [{
+		uid: "b4263dcc",
+		type: "loot",
+		table: 23
+	}]
+}

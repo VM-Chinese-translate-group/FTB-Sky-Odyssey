@@ -1,0 +1,7 @@
+{
+	title: "可重复任务",
+	icon: "extrautils2:drum 1 3",
+	always_invisible: false,
+	group: 0,
+	default_quest_shape: ""
+}

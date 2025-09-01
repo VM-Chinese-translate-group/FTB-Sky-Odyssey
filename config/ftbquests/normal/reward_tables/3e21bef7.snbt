@@ -1,0 +1,206 @@
+{
+	title: "电池能量",
+	loot_size: 27,
+	hide_tooltip: true,
+	rewards: [{
+		item: {
+			id: "actuallyadditions:battery_double_bauble",
+			tag: {
+				Energy: 0
+			}
+		},
+		weight: 5
+	},
+	{
+		item: {
+			id: "actuallyadditions:battery_triple_bauble",
+			tag: {
+				Energy: 0
+			}
+		},
+		weight: 4
+	},
+	{
+		item: {
+			id: "actuallyadditions:battery_quadruple_bauble",
+			tag: {
+				Energy: 0
+			}
+		},
+		weight: 3
+	},
+	{
+		item: {
+			id: "actuallyadditions:battery_quintuple_bauble",
+			tag: {
+				Energy: 0
+			}
+		},
+		weight: 2
+	},
+	{
+		item: {
+			id: "ic2:re_battery",
+			tag: {
+				charge: 10000.0d
+			}
+		},
+		weight: 3
+	},
+	{
+		item: {
+			id: "ic2:charging_re_battery",
+			tag: {},
+			Damage: 26s
+		},
+		weight: 4
+	},
+	{
+		item: {
+			id: "ic2:advanced_charging_re_battery",
+			tag: {},
+			Damage: 26s
+		},
+		weight: 3
+	},
+	{
+		item: {
+			id: "matteroverdrive:battery",
+			tag: {
+				energy: {
+					maxReceive: 400,
+					maxExtract: 800,
+					energy: 0,
+					capacity: 524288
+				}
+			},
+			Count: 1b
+		},
+		weight: 5
+	},
+	{
+		item: {
+			id: "matteroverdrive:hc_battery",
+			tag: {
+				energy: {
+					maxReceive: 4096,
+					maxExtract: 4096,
+					energy: 0,
+					capacity: 1048576
+				}
+			},
+			Count: 1b
+		},
+		weight: 2
+	},
+	{
+		item: "quantumstorage:quantum_battery"
+	},
+	{
+		item: {
+			id: "actuallyadditions:battery_bauble",
+			tag: {
+				Energy: 200000
+			}
+		},
+		weight: 3
+	},
+	{
+		item: "quantumstorage:quantum_battery"
+	},
+	{
+		item: {
+			id: "techreborn:lithiumbattery",
+			tag: {
+				energy: 0
+			}
+		},
+		weight: 2
+	},
+	{
+		item: {
+			id: "techreborn:rebattery",
+			tag: {
+				energy: 0
+			}
+		},
+		weight: 4
+	},
+	{
+		item: {
+			id: "thermalexpansion:capacitor",
+			tag: {
+				Energy: 25000000
+			},
+			Damage: 4s
+		},
+		weight: 3
+	},
+	{
+		item: {
+			id: "thermalexpansion:capacitor",
+			tag: {
+				Energy: 16000000
+			},
+			Damage: 3s
+		},
+		weight: 5
+	},
+	{
+		item: {
+			id: "thermalexpansion:capacitor",
+			tag: {
+				Energy: 9000000
+			},
+			Damage: 2s
+		},
+		weight: 6
+	},
+	{
+		item: {
+			id: "ic2:re_battery",
+			tag: {},
+			Damage: 26s
+		},
+		weight: 2
+	},
+	{
+		item: {
+			id: "actuallyadditions:battery_bauble",
+			tag: {
+				Energy: 0
+			}
+		},
+		weight: 5
+	},
+	{
+		item: {
+			id: "thermalexpansion:capacitor",
+			tag: {
+				Energy: 4000000
+			},
+			Damage: 1s
+		},
+		weight: 4
+	},
+	{
+		item: {
+			id: "thermalexpansion:capacitor",
+			tag: {
+				Energy: 1000000
+			}
+		},
+		weight: 5
+	},
+	{
+		item: "immersiveengineering:powerpack",
+		weight: 3
+	},
+	{
+		item: "draconicevolution:draconium_capacitor",
+		weight: 2
+	},
+	{
+		item: "draconicevolution:draconium_capacitor 1 1"
+	}]
+}

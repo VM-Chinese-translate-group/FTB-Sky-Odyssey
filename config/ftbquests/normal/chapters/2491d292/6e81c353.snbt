@@ -1,0 +1,15 @@
+{
+	title: "生物屠宰场",
+	icon: "draconicevolution:grinder",
+	x: -5.0d,
+	y: 2.0d,
+	shape: "rsquare",
+	dependencies: [
+		"d8d72231"
+	],
+	rewards: [{
+		uid: "1ebde5a6",
+		type: "random",
+		table: 23
+	}]
+}

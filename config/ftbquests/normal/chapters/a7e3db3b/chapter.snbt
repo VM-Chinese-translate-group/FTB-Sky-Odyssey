@@ -1,0 +1,13 @@
+{
+	title: "流体专精",
+	icon: {
+		id: "forge:bucketfilled",
+		tag: {
+			FluidName: "ic2heavy_water",
+			Amount: 1000
+		}
+	},
+	always_invisible: false,
+	group: 0,
+	default_quest_shape: ""
+}

@@ -1,0 +1,352 @@
+{
+	title: "史诗",
+	loot_size: 1,
+	hide_tooltip: true,
+	rewards: [{
+		item: "minecraft:diamond_sword"
+	},
+	{
+		item: "minecraft:diamond_pickaxe"
+	},
+	{
+		item: "minecraft:diamond_shovel"
+	},
+	{
+		item: "minecraft:diamond_axe"
+	},
+	{
+		item: "minecraft:diamond_hoe"
+	},
+	{
+		item: "minecraft:diamond_helmet"
+	},
+	{
+		item: "minecraft:diamond_chestplate"
+	},
+	{
+		item: "minecraft:diamond_leggings"
+	},
+	{
+		item: "minecraft:diamond_boots"
+	},
+	{
+		item: "minecraft:diamond"
+	},
+	{
+		item: {
+			id: "minecraft:enchanted_book",
+			tag: {
+				StoredEnchantments: [{
+					lvl: 3s,
+					id: 44s
+				}]
+			}
+		}
+	},
+	{
+		item: {
+			id: "minecraft:enchanted_book",
+			tag: {
+				StoredEnchantments: [{
+					lvl: 1s,
+					id: 43s
+				}]
+			}
+		}
+	},
+	{
+		item: {
+			id: "minecraft:enchanted_book",
+			tag: {
+				StoredEnchantments: [{
+					lvl: 3s,
+					id: 41s
+				}]
+			}
+		}
+	},
+	{
+		item: {
+			id: "minecraft:enchanted_book",
+			tag: {
+				StoredEnchantments: [{
+					lvl: 3s,
+					id: 40s
+				}]
+			}
+		}
+	},
+	{
+		item: {
+			id: "minecraft:enchanted_book",
+			tag: {
+				StoredEnchantments: [{
+					lvl: 3s,
+					id: 39s
+				}]
+			}
+		}
+	},
+	{
+		item: {
+			id: "minecraft:enchanted_book",
+			tag: {
+				StoredEnchantments: [{
+					lvl: 3s,
+					id: 38s
+				}]
+			}
+		}
+	},
+	{
+		item: {
+			id: "minecraft:enchanted_book",
+			tag: {
+				StoredEnchantments: [{
+					lvl: 2s,
+					id: 31s
+				}]
+			}
+		}
+	},
+	{
+		item: {
+			id: "minecraft:enchanted_book",
+			tag: {
+				StoredEnchantments: [{
+					lvl: 3s,
+					id: 30s
+				}]
+			}
+		}
+	},
+	{
+		item: {
+			id: "minecraft:enchanted_book",
+			tag: {
+				StoredEnchantments: [{
+					lvl: 4s,
+					id: 29s
+				}]
+			}
+		}
+	},
+	{
+		item: "immersiveengineering:metal_device1 1 8"
+	},
+	{
+		item: "thermalfoundation:tool.sickle_diamond"
+	},
+	{
+		item: "thermalfoundation:tool.shears_diamond"
+	},
+	{
+		item: "thermalfoundation:tool.bow_diamond"
+	},
+	{
+		item: {
+			id: "botania:incensestick",
+			tag: {
+				brewKey: "soulCross"
+			}
+		}
+	},
+	{
+		item: {
+			id: "botania:incensestick",
+			tag: {}
+		}
+	},
+	{
+		item: {
+			id: "botania:incensestick",
+			tag: {
+				brewKey: "speed"
+			}
+		}
+	},
+	{
+		item: {
+			id: "botania:incensestick",
+			tag: {
+				brewKey: "regen"
+			}
+		}
+	},
+	{
+		item: {
+			id: "botania:incensestick",
+			tag: {
+				brewKey: "regenWeak"
+			}
+		}
+	},
+	{
+		item: {
+			id: "botania:incensestick",
+			tag: {
+				brewKey: "jumpBoost"
+			}
+		}
+	},
+	{
+		item: {
+			id: "botania:incensestick",
+			tag: {
+				brewKey: "haste"
+			}
+		}
+	},
+	{
+		item: {
+			id: "botania:incensestick",
+			tag: {
+				brewKey: "strength"
+			}
+		}
+	},
+	{
+		item: {
+			id: "botania:incensestick",
+			tag: {
+				brewKey: "resistance"
+			}
+		}
+	},
+	{
+		item: {
+			id: "botania:incensestick",
+			tag: {
+				brewKey: "featherFeet"
+			}
+		}
+	},
+	{
+		item: {
+			id: "botania:incensestick",
+			tag: {
+				brewKey: "nightVision"
+			}
+		}
+	},
+	{
+		item: "botania:blacklotus"
+	},
+	{
+		item: "openblocks:epic_eraser"
+	},
+	{
+		item: {
+			id: "chisel:chisel_hitech",
+			tag: {
+				chiseldata: {}
+			}
+		}
+	},
+	{
+		item: "cookingforblockheads:sink",
+		count: 2
+	},
+	{
+		item: "cookingforblockheads:toaster"
+	},
+	{
+		item: "projecte:item.pe_fuel"
+	},
+	{
+		item: "storagedrawers:compdrawers"
+	},
+	{
+		item: {
+			id: "thermalexpansion:tank",
+			tag: {
+				RSControl: 0b,
+				Level: 0b
+			}
+		}
+	},
+	{
+		item: {
+			id: "thermalexpansion:dynamo",
+			tag: {
+				RSControl: 0b,
+				Facing: 1b,
+				Energy: 0,
+				Level: 0b
+			}
+		}
+	},
+	{
+		item: "mob_grinding_utils:saw"
+	},
+	{
+		item: "minecraft:skull 1 1"
+	},
+	{
+		item: "ic2:te 1 22"
+	},
+	{
+		item: "projecte:interdiction_torch"
+	},
+	{
+		item: "cookingforblockheads:oven"
+	},
+	{
+		item: "openblocks:builder_guide"
+	},
+	{
+		item: "darkutils:trap_move_hyper"
+	},
+	{
+		item: {
+			id: "chickens:spawn_egg",
+			tag: {
+				ChickenType: {
+					id: "morechickens:restoniacrystalchicken"
+				}
+			}
+		}
+	},
+	{
+		item: "darkutils:trap_move_fast"
+	},
+	{
+		item: "xnet:controller"
+	},
+	{
+		item: "fluxnetworks:fluxcontroller"
+	},
+	{
+		item: {
+			id: "thermalexpansion:satchel",
+			tag: {
+				Accessible: 1b
+			},
+			Damage: 3s
+		}
+	},
+	{
+		item: "randomthings:spectrecoil_normal"
+	},
+	{
+		item: "randomthings:spectrecoil_redstone"
+	},
+	{
+		item: "randomthings:advanceditemcollector"
+	},
+	{
+		item: "draconicevolution:infused_obsidian"
+	},
+	{
+		item: "mob_grinding_utils:absorption_hopper"
+	}],
+	loot_crate: {
+		string_id: "epic",
+		color: 8388863,
+		drops: {
+			boss: 200,
+			passive: 25,
+			monster: 10
+		}
+	}
+}

@@ -1,0 +1,26 @@
+{
+	title: "科技专精",
+	icon: {
+		id: "thermalexpansion:machine",
+		tag: {
+			RSControl: 0b,
+			Facing: 3b,
+			Energy: 0,
+			SideCache: [B;
+				1b,
+				1b,
+				2b,
+				2b,
+				2b,
+				2b
+			],
+			Level: 0b
+		}
+	},
+	description: [
+		"踏入科技发展的世界"
+	],
+	always_invisible: false,
+	group: 0,
+	default_quest_shape: ""
+}

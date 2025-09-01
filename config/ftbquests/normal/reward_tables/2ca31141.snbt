@@ -1,0 +1,154 @@
+{
+	title: "奇妙魔法",
+	loot_size: 27,
+	hide_tooltip: true,
+	rewards: [{
+		item: {
+			id: "thaumcraft:elemental_axe",
+			tag: {
+				infench: [{
+					lvl: 1s,
+					id: 2s
+				},
+				{
+					lvl: 1s,
+					id: 0s
+				}]
+			}
+		}
+	},
+	{
+		item: {
+			id: "thaumcraft:elemental_sword",
+			tag: {
+				infench: [{
+					lvl: 2s,
+					id: 5s
+				}]
+			}
+		}
+	},
+	{
+		item: {
+			id: "thaumcraft:elemental_shovel",
+			tag: {
+				infench: [{
+					lvl: 1s,
+					id: 1s
+				}]
+			}
+		}
+	},
+	{
+		item: {
+			id: "thaumcraft:elemental_pick",
+			tag: {
+				infench: [{
+					lvl: 1s,
+					id: 4s
+				},
+				{
+					lvl: 2s,
+					id: 3s
+				}]
+			}
+		}
+	},
+	{
+		item: "thaumcraft:elemental_hoe"
+	},
+	{
+		item: "thaumcraft:crimson_blade"
+	},
+	{
+		item: "thaumcraft:traveller_boots"
+	},
+	{
+		item: "thaumcraft:amulet_vis 1 1"
+	},
+	{
+		item: "thaumcraft:curio",
+		count: 64
+	},
+	{
+		item: "bloodmagic:blood_tank 1 14"
+	},
+	{
+		item: "bloodmagic:blood_rune 1 1",
+		count: 16
+	},
+	{
+		item: "bloodmagic:blood_rune 1 2",
+		count: 16
+	},
+	{
+		item: "bloodmagic:blood_rune 1 6",
+		count: 16
+	},
+	{
+		item: "bloodmagic:blood_rune 1 9",
+		count: 16
+	},
+	{
+		item: "bloodmagic:ritual_controller"
+	},
+	{
+		item: {
+			id: "bloodmagic:sentient_sword",
+			tag: {}
+		}
+	},
+	{
+		item: {
+			id: "bloodmagic:sentient_bow",
+			tag: {}
+		}
+	},
+	{
+		item: "bloodmagic:sigil_divination"
+	},
+	{
+		item: "thaumcraft:curio 1 1",
+		count: 64
+	},
+	{
+		item: "thaumcraft:curio 1 2",
+		count: 64
+	},
+	{
+		item: "thaumcraft:curio 1 3",
+		count: 64
+	},
+	{
+		item: "thaumcraft:curio 1 4",
+		count: 64
+	},
+	{
+		item: "thaumcraft:curio 1 5",
+		count: 64
+	},
+	{
+		item: "botania:spreader 1 3"
+	},
+	{
+		item: "botania:blacklotus",
+		count: 8
+	},
+	{
+		item: "botania:blacklotus 1 1",
+		count: 4
+	},
+	{
+		item: "botania:overgrowthseed",
+		count: 5
+	},
+	{
+		item: "bloodmagic:ritual_diviner 1 1"
+	},
+	{
+		item: "bloodmagic:ritual_diviner 1 2"
+	},
+	{
+		item: "bloodmagic:ritual_diviner"
+	}]
+}

@@ -1,0 +1,316 @@
+{
+	title: "非凡",
+	loot_size: 1,
+	hide_tooltip: true,
+	rewards: [{
+		item: "minecraft:iron_sword"
+	},
+	{
+		item: "minecraft:bow"
+	},
+	{
+		item: "minecraft:arrow"
+	},
+	{
+		item: "minecraft:iron_pickaxe"
+	},
+	{
+		item: "minecraft:iron_shovel"
+	},
+	{
+		item: "minecraft:iron_axe"
+	},
+	{
+		item: "minecraft:iron_hoe"
+	},
+	{
+		item: "minecraft:shears"
+	},
+	{
+		item: "minecraft:fishing_rod"
+	},
+	{
+		item: "minecraft:chainmail_helmet"
+	},
+	{
+		item: "minecraft:leather_helmet"
+	},
+	{
+		item: "minecraft:chainmail_chestplate"
+	},
+	{
+		item: "minecraft:leather_chestplate"
+	},
+	{
+		item: "minecraft:chainmail_leggings"
+	},
+	{
+		item: "minecraft:leather_leggings"
+	},
+	{
+		item: "minecraft:chainmail_boots"
+	},
+	{
+		item: "minecraft:leather_boots"
+	},
+	{
+		item: "minecraft:redstone_ore"
+	},
+	{
+		item: "minecraft:wool"
+	},
+	{
+		item: "minecraft:wool 1 1"
+	},
+	{
+		item: "minecraft:wool 1 2"
+	},
+	{
+		item: "minecraft:wool 1 3"
+	},
+	{
+		item: "minecraft:wool 1 4"
+	},
+	{
+		item: "minecraft:wool 1 5"
+	},
+	{
+		item: "minecraft:wool 1 6"
+	},
+	{
+		item: "minecraft:wool 1 7"
+	},
+	{
+		item: "minecraft:wool 1 8"
+	},
+	{
+		item: "minecraft:wool 1 9"
+	},
+	{
+		item: "minecraft:wool 1 10"
+	},
+	{
+		item: "minecraft:wool 1 11"
+	},
+	{
+		item: "minecraft:wool 1 12"
+	},
+	{
+		item: "minecraft:wool 1 13"
+	},
+	{
+		item: "minecraft:wool 1 14"
+	},
+	{
+		item: "minecraft:wool 1 15"
+	},
+	{
+		item: "minecraft:iron_bars"
+	},
+	{
+		item: "minecraft:hay_block"
+	},
+	{
+		item: "minecraft:piston"
+	},
+	{
+		item: "minecraft:iron_door"
+	},
+	{
+		item: "minecraft:iron_trapdoor"
+	},
+	{
+		item: "minecraft:redstone_torch"
+	},
+	{
+		item: "minecraft:redstone"
+	},
+	{
+		item: "minecraft:clay_ball"
+	},
+	{
+		item: "minecraft:flint"
+	},
+	{
+		item: "minecraft:quartz"
+	},
+	{
+		item: "minecraft:prismarine_shard"
+	},
+	{
+		item: "minecraft:book"
+	},
+	{
+		item: "minecraft:flint_and_steel"
+	},
+	{
+		item: "minecraft:name_tag"
+	},
+	{
+		item: "minecraft:bucket"
+	},
+	{
+		item: "minecraft:clock"
+	},
+	{
+		item: "minecraft:compass"
+	},
+	{
+		item: "minecraft:saddle"
+	},
+	{
+		item: {
+			id: "storagedrawers:basicdrawers",
+			tag: {
+				material: "oak"
+			}
+		}
+	},
+	{
+		item: {
+			id: "storagedrawers:basicdrawers",
+			tag: {
+				material: "oak"
+			},
+			Damage: 1s
+		}
+	},
+	{
+		item: {
+			id: "storagedrawers:basicdrawers",
+			tag: {
+				material: "oak"
+			},
+			Damage: 2s
+		}
+	},
+	{
+		item: {
+			id: "chesttransporter:chesttransporter_iron",
+			tag: {}
+		}
+	},
+	{
+		item: "betterbuilderswands:wandiron"
+	},
+	{
+		item: "thermalfoundation:tool.excavator_iron"
+	},
+	{
+		item: "thermalfoundation:tool.hammer_iron"
+	},
+	{
+		item: "thermalfoundation:tool.sickle_iron"
+	},
+	{
+		item: "thermalfoundation:tool.fishing_rod_iron"
+	},
+	{
+		item: "thermalfoundation:tool.bow_iron"
+	},
+	{
+		item: "immersiveengineering:material 1 1"
+	},
+	{
+		item: "ic2:fence"
+	},
+	{
+		item: "actuallyadditions:item_misc 1 12"
+	},
+	{
+		item: "thermalfoundation:tool.fishing_rod_iron"
+	},
+	{
+		item: {
+			id: "chesttransporter:chesttransporter_iron",
+			tag: {}
+		}
+	},
+	{
+		item: "cookingforblockheads:tool_rack"
+	},
+	{
+		item: "cookingforblockheads:corner"
+	},
+	{
+		item: "cookingforblockheads:cabinet"
+	},
+	{
+		item: "cookingforblockheads:counter"
+	},
+	{
+		item: "extrautils2:wateringcan 1 1000"
+	},
+	{
+		item: "mysticalagriculture:ice_seeds"
+	},
+	{
+		item: "mysticalagriculture:zombie_seeds"
+	},
+	{
+		item: "mysticalagriculture:water_seeds"
+	},
+	{
+		item: "mysticalagriculture:wood_seeds"
+	},
+	{
+		item: "mysticalagriculture:nature_seeds"
+	},
+	{
+		item: "mysticalagriculture:dirt_seeds"
+	},
+	{
+		item: "mysticalagriculture:stone_seeds"
+	},
+	{
+		item: "immersiveengineering:metal_ladder"
+	},
+	{
+		item: "openblocks:guide"
+	},
+	{
+		item: "openblocks:fan"
+	},
+	{
+		item: "openblocks:sleeping_bag"
+	},
+	{
+		item: "minecraft:sponge"
+	},
+	{
+		item: "thaumcraft:nugget 1 5"
+	},
+	{
+		item: "thaumcraft:amber"
+	},
+	{
+		item: "fluxnetworks:fluxcore"
+	},
+	{
+		item: "rftools:smartwrench"
+	},
+	{
+		item: {
+			id: "thermalexpansion:satchel",
+			tag: {
+				Accessible: 1b
+			},
+			Damage: 1s
+		}
+	},
+	{
+		item: "uppers:upper"
+	},
+	{
+		item: "actuallyadditions:block_greenhouse_glass"
+	}],
+	loot_crate: {
+		string_id: "uncommon",
+		color: 3648105,
+		drops: {
+			boss: 0,
+			passive: 500,
+			monster: 300
+		}
+	}
+}

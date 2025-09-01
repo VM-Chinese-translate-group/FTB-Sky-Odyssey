@@ -1,0 +1,7 @@
+{
+	title: "龙研精通",
+	icon: "draconicevolution:crafting_injector 1 2",
+	always_invisible: false,
+	group: 0,
+	default_quest_shape: ""
+}

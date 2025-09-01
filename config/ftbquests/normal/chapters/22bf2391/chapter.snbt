@@ -1,0 +1,7 @@
+{
+	title: "能源专精",
+	icon: "ic2:te 1 22",
+	always_invisible: false,
+	group: 0,
+	default_quest_shape: ""
+}

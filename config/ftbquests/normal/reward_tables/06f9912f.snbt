@@ -1,0 +1,90 @@
+{
+	title: "存储",
+	loot_size: 27,
+	hide_tooltip: true,
+	rewards: [{
+		item: "appliedenergistics2:crafting_storage_64k"
+	},
+	{
+		item: {
+			id: "appliedenergistics2:storage_cell_64k",
+			tag: {}
+		}
+	},
+	{
+		item: {
+			id: "appliedenergistics2:fluid_storage_cell_64k",
+			tag: {}
+		}
+	},
+	{
+		item: "appliedenergistics2:material 1 38"
+	},
+	{
+		item: "appliedenergistics2:material 1 57"
+	},
+	{
+		item: {
+			id: "extracells:storage.fluid",
+			tag: {},
+			Damage: 3s
+		}
+	},
+	{
+		item: "extracells:storage.component 1 7"
+	},
+	{
+		item: "refinedstorage:fluid_storage_part"
+	},
+	{
+		item: "refinedstorage:storage_part 1 3"
+	},
+	{
+		item: {
+			id: "refinedstorage:fluid_storage_disk",
+			tag: {
+				IdLeast: -7272261241416756267L,
+				IdMost: -852734404209324693L
+			}
+		}
+	},
+	{
+		item: {
+			id: "refinedstorage:storage_disk",
+			tag: {
+				IdLeast: -7653631960903168024L,
+				IdMost: 912533791186045179L
+			},
+			Damage: 3s
+		}
+	},
+	{
+		item: "refinedstorage:fluid_storage"
+	},
+	{
+		item: "refinedstorage:storage 1 3"
+	},
+	{
+		item: "appliedenergistics2:chest"
+	},
+	{
+		item: {
+			id: "draconicevolution:draconium_chest",
+			tag: {
+				ChestColour: 6553750
+			}
+		}
+	},
+	{
+		item: "ironchest:iron_chest 1 5"
+	},
+	{
+		item: "projecte:alchemical_chest"
+	},
+	{
+		item: "bloodmagic:blood_tank 1 3"
+	},
+	{
+		item: "enderstorage:ender_storage 1 1"
+	}]
+}

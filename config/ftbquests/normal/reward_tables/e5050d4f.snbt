@@ -1,0 +1,144 @@
+{
+	title: "实用扩展物品",
+	loot_size: 27,
+	hide_tooltip: true,
+	rewards: [{
+		item: {
+			id: "actuallyadditions:battery_quintuple_bauble",
+			tag: {
+				Energy: 2000000
+			}
+		}
+	},
+	{
+		item: "actuallyadditions:item_misc 1 24",
+		count: 64
+	},
+	{
+		item: {
+			id: "actuallyadditions:item_growth_ring",
+			tag: {
+				Energy: 1000000
+			}
+		}
+	},
+	{
+		item: {
+			id: "actuallyadditions:item_drill",
+			tag: {
+				Energy: 250000
+			},
+			Damage: 13s
+		}
+	},
+	{
+		item: {
+			id: "actuallyadditions:item_potion_ring_advanced",
+			tag: {
+				Blaze: 413
+			},
+			Damage: 1s
+		}
+	},
+	{
+		item: {
+			id: "actuallyadditions:item_potion_ring_advanced",
+			tag: {
+				Blaze: 413
+			},
+			Damage: 2s
+		}
+	},
+	{
+		item: {
+			id: "actuallyadditions:item_potion_ring_advanced",
+			tag: {
+				Blaze: 408
+			},
+			Damage: 2s
+		}
+	},
+	{
+		item: {
+			id: "actuallyadditions:item_potion_ring_advanced",
+			tag: {
+				Blaze: 402
+			},
+			Damage: 3s
+		}
+	},
+	{
+		item: {
+			id: "actuallyadditions:item_potion_ring_advanced",
+			tag: {
+				Blaze: 792
+			},
+			Damage: 4s
+		}
+	},
+	{
+		item: "actuallyadditions:item_paxel_crystal_green"
+	},
+	{
+		item: {
+			id: "actuallyadditions:item_potion_ring_advanced",
+			tag: {
+				Blaze: 422
+			},
+			Damage: 9s
+		}
+	},
+	{
+		item: {
+			id: "actuallyadditions:item_potion_ring_advanced",
+			tag: {
+				Blaze: 415
+			},
+			Damage: 8s
+		}
+	},
+	{
+		item: {
+			id: "actuallyadditions:item_potion_ring_advanced",
+			tag: {
+				Blaze: 399
+			},
+			Damage: 7s
+		}
+	},
+	{
+		item: {
+			id: "actuallyadditions:item_potion_ring_advanced",
+			tag: {
+				Blaze: 391
+			},
+			Damage: 6s
+		}
+	},
+	{
+		item: {
+			id: "actuallyadditions:potion_ring_advanced_bauble",
+			tag: {
+				Blaze: 800
+			},
+			Damage: 4s
+		}
+	},
+	{
+		item: {
+			id: "actuallyadditions:potion_ring_advanced_bauble",
+			tag: {
+				Blaze: 419
+			}
+		}
+	},
+	{
+		item: {
+			id: "actuallyadditions:item_potion_ring_advanced",
+			tag: {
+				Blaze: 350
+			},
+			Damage: 5s
+		}
+	}]
+}

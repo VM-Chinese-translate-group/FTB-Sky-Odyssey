@@ -1,0 +1,190 @@
+{
+	title: "稀有",
+	loot_size: 1,
+	hide_tooltip: true,
+	rewards: [{
+		item: "actuallyadditions:item_paxel_crystal_red"
+	},
+	{
+		item: "actuallyadditions:item_pickaxe_crystal_red"
+	},
+	{
+		item: "actuallyadditions:item_axe_crystal_red"
+	},
+	{
+		item: "actuallyadditions:item_shovel_crystal_red"
+	},
+	{
+		item: "actuallyadditions:item_sword_crystal_red"
+	},
+	{
+		item: "actuallyadditions:item_hoe_crystal_red"
+	},
+	{
+		item: "actuallyadditions:item_helm_crystal_red"
+	},
+	{
+		item: "actuallyadditions:item_chest_crystal_red"
+	},
+	{
+		item: "actuallyadditions:item_pants_crystal_red"
+	},
+	{
+		item: "minecraft:piston"
+	},
+	{
+		item: "minecraft:sticky_piston"
+	},
+	{
+		item: "minecraft:iron_door"
+	},
+	{
+		item: "minecraft:dispenser"
+	},
+	{
+		item: "minecraft:hopper"
+	},
+	{
+		item: "minecraft:coal"
+	},
+	{
+		item: "minecraft:coal 1 1"
+	},
+	{
+		item: "minecraft:diamond"
+	},
+	{
+		item: "minecraft:redstone"
+	},
+	{
+		item: "minecraft:glowstone_dust"
+	},
+	{
+		item: "minecraft:bone"
+	},
+	{
+		item: "minecraft:ender_pearl"
+	},
+	{
+		item: "minecraft:dye"
+	},
+	{
+		item: "minecraft:tnt"
+	},
+	{
+		item: "minecraft:ender_eye"
+	},
+	{
+		item: "minecraft:golden_carrot"
+	},
+	{
+		item: "minecraft:golden_apple"
+	},
+	{
+		item: {
+			id: "thaumcraft:golem",
+			tag: {
+				props: 282574488338432L
+			}
+		}
+	},
+	{
+		item: "chickens:colored_egg"
+	},
+	{
+		item: "immersiveengineering:tool"
+	},
+	{
+		item: "botania:pool"
+	},
+	{
+		item: "thermalfoundation:tool.fishing_rod_gold"
+	},
+	{
+		item: "thermalfoundation:tool.shears_gold"
+	},
+	{
+		item: "architecturecraft:hammer"
+	},
+	{
+		item: "appliedenergistics2:certus_quartz_sword"
+	},
+	{
+		item: "appliedenergistics2:certus_quartz_spade"
+	},
+	{
+		item: "appliedenergistics2:certus_quartz_hoe"
+	},
+	{
+		item: "appliedenergistics2:certus_quartz_axe"
+	},
+	{
+		item: "appliedenergistics2:certus_quartz_pickaxe"
+	},
+	{
+		item: "actuallyadditions:item_boots_crystal_red"
+	},
+	{
+		item: "mob_grinding_utils:entity_conveyor"
+	},
+	{
+		item: "darkutils:trap_move"
+	},
+	{
+		item: "fluxnetworks:fluxpoint"
+	},
+	{
+		item: {
+			id: "chesttransporter:chesttransporter_diamond",
+			tag: {}
+		}
+	},
+	{
+		item: "cookingforblockheads:fridge"
+	},
+	{
+		item: "mob_grinding_utils:fan"
+	},
+	{
+		item: "openblocks:sponge_on_a_stick"
+	},
+	{
+		item: "fluxnetworks:fluxplug"
+	},
+	{
+		item: {
+			id: "thermalexpansion:satchel",
+			tag: {
+				Accessible: 1b
+			},
+			Damage: 2s
+		}
+	},
+	{
+		item: "longfallboots:longfallboots"
+	},
+	{
+		item: "randomthings:spectrecoil_number"
+	},
+	{
+		item: "darkutils:ender_hopper"
+	},
+	{
+		item: "randomthings:itemcollector"
+	},
+	{
+		item: "storagedrawers:compdrawers"
+	},
+	{
+		item: "mysticalagriculture:chunk 1 6"
+	}],
+	loot_crate: {
+		string_id: "rare",
+		color: 38143,
+		drops: {
+			boss: 2000,
+			passive: 100,
+			monster: 90
+		}
+	}
+}

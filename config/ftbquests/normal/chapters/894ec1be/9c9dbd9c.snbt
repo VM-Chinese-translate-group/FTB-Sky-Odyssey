@@ -1,0 +1,26 @@
+{
+	title: "存储",
+	x: 0.0d,
+	y: -4.0d,
+	tasks: [{
+		uid: "ef9dcaa3",
+		type: "item",
+		items: [{
+			id: "storagedrawers:basicdrawers",
+			tag: {
+				material: "oak"
+			}
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "76b0fefb",
+		type: "random",
+		table: 28
+	},
+	{
+		uid: "efbf659a",
+		type: "item",
+		item: "projectex:stone_table"
+	}]
+}

@@ -1,0 +1,13 @@
+{
+	title: "终章",
+	icon: "draconicevolution:reactor_core",
+	description: [
+		"若你想了解这些目标背后的故事",
+		"请前往twitch.tv/button向他提问",
+		"这个整合包诞生于他在FTB天空冒险完结后",
+		"无所事事时的突发奇想"
+	],
+	always_invisible: false,
+	group: 0,
+	default_quest_shape: ""
+}

@@ -1,0 +1,145 @@
+{
+	title: "究极能量装备",
+	loot_size: 27,
+	hide_tooltip: true,
+	rewards: [{
+		item: {
+			id: "redstonearsenal:armor.helmet_flux",
+			tag: {
+				Energy: 800000
+			}
+		}
+	},
+	{
+		item: {
+			id: "redstonearsenal:armor.plate_flux",
+			tag: {
+				Energy: 800000
+			}
+		}
+	},
+	{
+		item: {
+			id: "redstonearsenal:armor.legs_flux",
+			tag: {
+				Energy: 800000
+			}
+		}
+	},
+	{
+		item: {
+			id: "redstonearsenal:armor.boots_flux",
+			tag: {
+				Energy: 800000
+			}
+		}
+	},
+	{
+		item: {
+			id: "redstonearsenal:tool.sword_flux",
+			tag: {
+				Energy: 320000
+			}
+		}
+	},
+	{
+		item: {
+			id: "redstonearsenal:tool.battlewrench_flux",
+			tag: {
+				Energy: 320000
+			}
+		}
+	},
+	{
+		item: {
+			id: "redstonearsenal:tool.wrench_flux",
+			tag: {
+				Energy: 320000
+			}
+		}
+	},
+	{
+		item: {
+			id: "redstonearsenal:tool.shovel_flux",
+			tag: {
+				Energy: 320000
+			}
+		}
+	},
+	{
+		item: {
+			id: "redstonearsenal:tool.pickaxe_flux",
+			tag: {
+				Energy: 320000
+			}
+		}
+	},
+	{
+		item: {
+			id: "redstonearsenal:tool.axe_flux",
+			tag: {
+				Energy: 320000
+			}
+		}
+	},
+	{
+		item: {
+			id: "redstonearsenal:tool.bow_flux",
+			tag: {
+				Energy: 320000
+			}
+		}
+	},
+	{
+		item: {
+			id: "redstonearsenal:tool.hammer_flux",
+			tag: {
+				Energy: 320000
+			}
+		}
+	},
+	{
+		item: {
+			id: "redstonearsenal:tool.sickle_flux",
+			tag: {
+				Energy: 320000
+			}
+		}
+	},
+	{
+		item: {
+			id: "redstonearsenal:tool.fishing_rod_flux",
+			tag: {
+				Energy: 320000
+			}
+		}
+	},
+	{
+		item: {
+			id: "redstonearsenal:tool.excavator_flux",
+			tag: {
+				Energy: 320000
+			}
+		}
+	},
+	{
+		item: {
+			id: "redstonearsenal:tool.shield_flux",
+			tag: {
+				Energy: 320000
+			}
+		}
+	},
+	{
+		item: {
+			id: "redstonearsenal:util.quiver_flux",
+			tag: {
+				Energy: 320000
+			}
+		}
+	},
+	{
+		item: "redstonearsenal:storage",
+		count: 6
+	}]
+}

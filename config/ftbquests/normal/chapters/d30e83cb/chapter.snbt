@@ -1,0 +1,10 @@
+{
+	title: "魔法专精",
+	icon: "thaumcraft:centrifuge",
+	description: [
+		"奇妙魔法世界的入门介绍"
+	],
+	always_invisible: false,
+	group: 0,
+	default_quest_shape: ""
+}

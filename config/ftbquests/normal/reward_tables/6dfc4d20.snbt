@@ -1,0 +1,127 @@
+{
+	title: "矿石箱",
+	loot_size: 1,
+	rewards: [{
+		item: "techreborn:ore 1 8"
+	},
+	{
+		item: "thaumcraft:ore_amber"
+	},
+	{
+		item: "thermalfoundation:ore 1 7"
+	},
+	{
+		item: "thermalfoundation:ore 1 6"
+	},
+	{
+		item: "actuallyadditions:block_misc 1 3"
+	},
+	{
+		item: "minecraft:emerald_ore"
+	},
+	{
+		item: "minecraft:iron_ore"
+	},
+	{
+		item: "thermalfoundation:ore 1 3"
+	},
+	{
+		item: "thermalfoundation:ore 1 2"
+	},
+	{
+		item: "minecraft:redstone_ore"
+	},
+	{
+		item: "minecraft:gold_ore"
+	},
+	{
+		item: "thermalfoundation:ore"
+	},
+	{
+		item: "thermalfoundation:ore 1 4"
+	},
+	{
+		item: "minecraft:coal_ore"
+	},
+	{
+		item: "thermalfoundation:ore 1 1"
+	},
+	{
+		item: "thermalfoundation:ore 1 5"
+	},
+	{
+		item: "techreborn:ore 1 11"
+	},
+	{
+		item: "mysticalagriculture:inferium_ore"
+	},
+	{
+		item: "techreborn:ore"
+	},
+	{
+		item: "techreborn:ore 1 1"
+	},
+	{
+		item: "techreborn:ore 1 3"
+	},
+	{
+		item: "techreborn:ore 1 4"
+	},
+	{
+		item: "mysticalagriculture:prosperity_ore"
+	},
+	{
+		item: "minecraft:diamond_ore"
+	},
+	{
+		item: "techreborn:ore 1 6"
+	},
+	{
+		item: "thaumcraft:ore_cinnabar"
+	},
+	{
+		item: "thaumcraft:ore_quartz"
+	},
+	{
+		item: "woot:stygianironore"
+	},
+	{
+		item: "rftools:dimensional_shard_ore"
+	},
+	{
+		item: "techreborn:ore 1 10"
+	},
+	{
+		item: "techreborn:ore 1 9"
+	},
+	{
+		item: "techreborn:ore 1 2"
+	},
+	{
+		item: "techreborn:ore 1 5"
+	},
+	{
+		item: "techreborn:ore 1 7"
+	},
+	{
+		item: "minecraft:lapis_ore"
+	},
+	{
+		item: "ic2:resource 1 4"
+	},
+	{
+		item: "minecraft:quartz_ore"
+	},
+	{
+		item: "appliedenergistics2:quartz_ore"
+	}],
+	loot_crate: {
+		string_id: "ore_crate",
+		color: 65535,
+		drops: {
+			boss: 0,
+			passive: 80,
+			monster: 75
+		}
+	}
+}

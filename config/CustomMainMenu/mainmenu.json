@@ -214,7 +214,7 @@
 				"link" : "http://www.feed-the-beast.com/"
             }
         },
-        "creeperhost":
+        "bisect":
         {
             "text" : "",
             "posX" : -22,
@@ -223,10 +223,14 @@
             "height" : 20,
 			"alignment" : "top_right",
 			"tooltip": "\u73b0\u5728\u5f00\u4e2a\u670d\u52a1\u5668",
-			"texture" : "mainmenu:creeperhost.png",
+			"texture" : "mainmenu:bisect.png",
 			"imageWidth": "40",
 			"imageHeight": "40",
-            "wrappedButton" : 30051988
+            "action" : 
+            {
+                "type" : "openLink",
+				"link" : "https://go.ftb.team/bh"
+            }
         },
         "wulian":
         {
@@ -236,7 +240,7 @@
             "width" : 20,
             "height" : 20,
 			"alignment" : "top_right",
-			"tooltip": "\u6c49\u5316\u4f5c\u8005\u6342\u8138derB\u7ad9",
+			"tooltip": "\u6c49\u5316\u4f5c\u8005\u6342\u8138B\u7ad9",
 			"texture" : "mainmenu:wulian.png",
 			"imageWidth": "72",
 			"imageHeight": "72",

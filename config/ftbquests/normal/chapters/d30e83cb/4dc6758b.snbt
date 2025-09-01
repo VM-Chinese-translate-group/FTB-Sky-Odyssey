@@ -1,0 +1,19 @@
+{
+	x: 4.0d,
+	y: 1.0d,
+	tasks: [{
+		uid: "37e6c22f",
+		type: "item",
+		title: "击杀盖亚守护者 II",
+		items: [{
+			item: "botania:dice"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "eb99053b",
+		type: "random",
+		table: 37
+	}]
+}

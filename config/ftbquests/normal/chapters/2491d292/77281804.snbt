@@ -1,0 +1,16 @@
+{
+	title: "工具精通",
+	icon: "ic2:forge_hammer",
+	x: -3.0d,
+	y: 3.0d,
+	shape: "rsquare",
+	description: "完成工具精通章节",
+	dependencies: [
+		"4182c569"
+	],
+	rewards: [{
+		uid: "7769395a",
+		type: "loot",
+		table: 37
+	}]
+}

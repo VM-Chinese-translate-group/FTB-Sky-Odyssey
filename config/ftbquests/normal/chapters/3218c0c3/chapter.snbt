@@ -1,0 +1,14 @@
+{
+	title: "科技精通",
+	icon: {
+		id: "simplyjetpacks:itemjetpack",
+		tag: {
+			Energy: 0,
+			JetpackParticleType: 0
+		},
+		Damage: 18s
+	},
+	always_invisible: false,
+	group: 0,
+	default_quest_shape: ""
+}

@@ -1,0 +1,21 @@
+{
+	title: "资源生成入门",
+	icon: {
+		id: "roost:chicken",
+		tag: {
+			Chicken: "minecraft:chicken"
+		}
+	},
+	x: -7.0d,
+	y: -1.0d,
+	shape: "rsquare",
+	description: "完成资源生成章节",
+	dependencies: [
+		"d1ae9b93"
+	],
+	rewards: [{
+		uid: "30c93c7b",
+		type: "loot",
+		table: 22
+	}]
+}

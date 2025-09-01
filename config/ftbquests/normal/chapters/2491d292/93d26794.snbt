@@ -1,0 +1,26 @@
+{
+	title: "科技专精",
+	icon: {
+		id: "extrautils2:machine",
+		tag: {
+			Type: "extrautils2:generator"
+		}
+	},
+	x: -3.0d,
+	y: 1.0d,
+	shape: "rsquare",
+	description: "完成科技专精章节",
+	dependencies: [
+		"5e6d5c74"
+	],
+	rewards: [{
+		uid: "bbd6fdd8",
+		type: "loot",
+		table: 22
+	},
+	{
+		uid: "42935c7f",
+		type: "item",
+		item: "ftb_beast_coin_miner:beast_coin_miner"
+	}]
+}

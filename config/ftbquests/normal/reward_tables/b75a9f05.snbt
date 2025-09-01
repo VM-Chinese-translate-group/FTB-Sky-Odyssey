@@ -1,0 +1,124 @@
+{
+	title: "魔力花",
+	loot_size: 27,
+	hide_tooltip: true,
+	rewards: [{
+		item: {
+			id: "botania:specialflower",
+			tag: {
+				type: "endoflame"
+			}
+		},
+		count: 8
+	},
+	{
+		item: {
+			id: "botania:specialflower",
+			tag: {
+				type: "entropinnyum"
+			}
+		},
+		count: 8
+	},
+	{
+		item: {
+			id: "botania:specialflower",
+			tag: {
+				type: "gourmaryllis"
+			}
+		},
+		count: 8
+	},
+	{
+		item: {
+			id: "botania:specialflower",
+			tag: {
+				type: "hydroangeas"
+			}
+		},
+		count: 8
+	},
+	{
+		item: {
+			id: "botania:specialflower",
+			tag: {
+				type: "kekimurus"
+			}
+		},
+		count: 8
+	},
+	{
+		item: {
+			id: "botania:specialflower",
+			tag: {
+				type: "munchdew"
+			}
+		},
+		count: 8
+	},
+	{
+		item: {
+			id: "botania:specialflower",
+			tag: {
+				type: "narslimmus"
+			}
+		},
+		count: 8
+	},
+	{
+		item: {
+			id: "botania:specialflower",
+			tag: {
+				type: "rafflowsia"
+			}
+		},
+		count: 8
+	},
+	{
+		item: {
+			id: "botania:specialflower",
+			tag: {
+				type: "arcanerose"
+			}
+		},
+		count: 8
+	},
+	{
+		item: {
+			id: "botania:specialflower",
+			tag: {
+				type: "shulk_me_not"
+			}
+		},
+		count: 8
+	},
+	{
+		item: {
+			id: "botania:specialflower",
+			tag: {
+				type: "spectrolus"
+			}
+		},
+		count: 8
+	},
+	{
+		item: {
+			id: "botania:specialflower",
+			tag: {
+				type: "thermalily"
+			}
+		},
+		count: 8
+	},
+	{
+		item: "botania:spreader 1 3"
+	},
+	{
+		item: {
+			id: "botania:specialflower",
+			tag: {
+				type: "dandelifeon"
+			}
+		}
+	}]
+}

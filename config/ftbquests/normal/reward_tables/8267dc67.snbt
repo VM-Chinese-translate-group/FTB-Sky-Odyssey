@@ -1,0 +1,656 @@
+{
+	title: "繁殖相关物品",
+	loot_size: 1,
+	rewards: [{
+		item: "mysticalagriculture:dirt_seeds"
+	},
+	{
+		item: "mysticalagriculture:nature_seeds"
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "morechickens:amberchicken",
+				Gain: 1,
+				Strength: 1
+			}
+		},
+		count: 2
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:glowstonechicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:cyanchicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:coalchicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:brownchicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:soulsandchicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "morechickens:brasschicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:yellowchicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:ironchicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:lightbluechicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:limechicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:orangechicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:pinkchicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:purplechicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:redstonechicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:snowballchicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:stringchicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:glasschicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:claychicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "morechickens:nickelchicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "morechickens:blackquartzchicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:blackchicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:bluechicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:flintchicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:greenchicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:logchicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:quartzchicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:redchicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:sandchicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:whitechicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "morechickens:tinchicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:obsidianchicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:diamondchicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "morechickens:silverorechicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "morechickens:rubberchicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "morechickens:leadchicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "morechickens:graphitechicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "morechickens:bronzechicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:goldchicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:lavachicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:leatherchicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:magentachicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:netherwartchicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:silverdyechicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:waterchicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "morechickens:aluminumchicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "morechickens:copperchicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:slimechicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:gunpowderchicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "morechickens:restoniacrystalchicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:graychicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	},
+	{
+		item: "mysticalagriculture:rubber_seeds"
+	},
+	{
+		item: "mysticalagriculture:slime_seeds"
+	},
+	{
+		item: "mysticalagriculture:sheep_seeds"
+	},
+	{
+		item: "mysticalagriculture:cow_seeds"
+	},
+	{
+		item: "mysticalagriculture:chicken_seeds"
+	},
+	{
+		item: "mysticalagriculture:pig_seeds"
+	},
+	{
+		item: "mysticalagriculture:coal_seeds"
+	},
+	{
+		item: "mysticalagriculture:nether_seeds"
+	},
+	{
+		item: "mysticalagriculture:silicon_seeds"
+	},
+	{
+		item: "mysticalagriculture:sulfur_seeds"
+	},
+	{
+		item: "mysticalagriculture:aluminum_seeds"
+	},
+	{
+		item: "mysticalagriculture:copper_seeds"
+	},
+	{
+		item: "mysticalagriculture:grains_of_infinity_seeds"
+	},
+	{
+		item: "mysticalagriculture:mystical_flower_seeds"
+	},
+	{
+		item: "mysticalagriculture:uranium_238_seeds"
+	},
+	{
+		item: "mysticalagriculture:marble_seeds"
+	},
+	{
+		item: "mysticalagriculture:limestone_seeds"
+	},
+	{
+		item: "mysticalagriculture:basalt_seeds"
+	},
+	{
+		item: "mysticalagriculture:stone_seeds"
+	},
+	{
+		item: "mysticalagriculture:wood_seeds"
+	},
+	{
+		item: "mysticalagriculture:water_seeds"
+	},
+	{
+		item: "mysticalagriculture:ice_seeds"
+	},
+	{
+		item: "mysticalagriculture:zombie_seeds"
+	},
+	{
+		item: "mysticalagriculture:fire_seeds"
+	},
+	{
+		item: "mysticalagriculture:dye_seeds"
+	}],
+	loot_crate: {
+		string_id: "breedables",
+		color: 16777215,
+		drops: {
+			boss: 0,
+			passive: 75,
+			monster: 0
+		}
+	}
+}

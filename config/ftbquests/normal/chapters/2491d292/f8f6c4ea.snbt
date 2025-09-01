@@ -1,0 +1,16 @@
+{
+	title: "龙研精通",
+	icon: "draconicevolution:crafting_injector 1 2",
+	x: -1.0d,
+	y: 0.0d,
+	shape: "rsquare",
+	description: "完成龙研精通章节",
+	dependencies: [
+		"d1cb74b1"
+	],
+	rewards: [{
+		uid: "11fd1700",
+		type: "loot",
+		table: 23
+	}]
+}

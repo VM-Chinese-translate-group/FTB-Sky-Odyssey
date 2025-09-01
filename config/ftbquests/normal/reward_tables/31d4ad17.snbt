@@ -1,0 +1,255 @@
+{
+	title: "游戏终局",
+	loot_size: 1,
+	rewards: [{
+		item: "minecraft:clay_ball",
+		weight: 10
+	},
+	{
+		item: "draconicevolution:chaotic_core",
+		weight: 10
+	},
+	{
+		item: "draconicevolution:magnet 1 1",
+		weight: 10
+	},
+	{
+		item: {
+			id: "draconicevolution:dislocator_advanced",
+			tag: {}
+		},
+		weight: 10
+	},
+	{
+		item: "draconicevolution:draconic_boots",
+		weight: 10
+	},
+	{
+		item: "draconicevolution:draconic_legs",
+		weight: 10
+	},
+	{
+		item: "draconicevolution:draconic_chest",
+		weight: 10
+	},
+	{
+		item: "draconicevolution:draconic_helm",
+		weight: 10
+	},
+	{
+		item: {
+			id: "draconicevolution:draconic_sword",
+			tag: {}
+		},
+		weight: 10
+	},
+	{
+		item: {
+			ForgeCaps: {
+				Parent: {
+					Size: 27,
+					Items: []
+				}
+			},
+			id: "draconicevolution:draconic_staff_of_power",
+			tag: {}
+		},
+		weight: 10
+	},
+	{
+		item: "projectex:final_star",
+		weight: 10
+	},
+	{
+		item: {
+			id: "projectex:magnum_star_sphere",
+			tag: {}
+		},
+		weight: 10
+	},
+	{
+		item: {
+			id: "projecte:item.pe_rm_morning_star",
+			tag: {}
+		},
+		weight: 10
+	},
+	{
+		item: {
+			id: "projecte:item.pe_rm_katar",
+			tag: {}
+		},
+		weight: 10
+	},
+	{
+		item: {
+			ForgeCaps: {
+				Parent: {
+					Size: 18,
+					Items: []
+				}
+			},
+			id: "draconicevolution:draconic_shovel",
+			tag: {}
+		},
+		weight: 10
+	},
+	{
+		item: {
+			ForgeCaps: {
+				Parent: {
+					Size: 18,
+					Items: []
+				}
+			},
+			id: "draconicevolution:draconic_pick",
+			tag: {}
+		},
+		weight: 10
+	},
+	{
+		item: {
+			id: "draconicevolution:draconic_hoe",
+			tag: {}
+		},
+		weight: 10
+	},
+	{
+		item: {
+			id: "draconicevolution:draconic_bow",
+			tag: {}
+		},
+		weight: 10
+	},
+	{
+		item: {
+			ForgeCaps: {
+				Parent: {
+					Size: 18,
+					Items: []
+				}
+			},
+			id: "draconicevolution:draconic_axe",
+			tag: {}
+		}
+	},
+	{
+		item: "draconicevolution:crafting_injector 1 3",
+		weight: 10
+	},
+	{
+		item: {
+			id: "thermalinnovation:drill",
+			tag: {
+				Energy: 600000,
+				Mode: 4
+			},
+			Damage: 32000s
+		},
+		weight: 10
+	},
+	{
+		item: "compacter:cobbler",
+		weight: 10
+	},
+	{
+		item: {
+			id: "thermalexpansion:capacitor",
+			tag: {
+				Energy: 25000000
+			},
+			Damage: 32000s
+		},
+		weight: 10
+	},
+	{
+		item: {
+			id: "thermalcultivation:watering_can",
+			tag: {
+				Water: 60000,
+				Mode: 4
+			},
+			Damage: 32000s
+		},
+		weight: 10
+	},
+	{
+		item: "thaumcraft:creative_flux_sponge",
+		weight: 10
+	},
+	{
+		item: "techreborn:creative_solar_panel",
+		weight: 10
+	},
+	{
+		item: {
+			id: "thermalinnovation:quiver",
+			tag: {},
+			Damage: 32000s
+		},
+		weight: 10
+	},
+	{
+		item: {
+			id: "thermalinnovation:injector",
+			tag: {},
+			Damage: 32000s
+		},
+		weight: 10
+	},
+	{
+		item: {
+			id: "thermalinnovation:magnet",
+			tag: {
+				Energy: 600000
+			},
+			Damage: 32000s
+		},
+		weight: 10
+	},
+	{
+		item: {
+			id: "thermalinnovation:saw",
+			tag: {
+				Energy: 600000,
+				Mode: 4
+			},
+			Damage: 32000s
+		},
+		weight: 10
+	},
+	{
+		item: {
+			id: "enderio:block_cap_bank",
+			tag: {
+				"enderio:energy": 50000000
+			}
+		},
+		weight: 10
+	},
+	{
+		item: "thermalfoundation:upgrade 1 256"
+	},
+	{
+		item: "storagedrawers:upgrade_creative 1 1",
+		weight: 5
+	},
+	{
+		item: {
+			ForgeCaps: {
+				Parent: {}
+			},
+			id: "yabba:upgrade_creative"
+		},
+		weight: 5
+	}],
+	loot_crate: {
+		string_id: "game_over",
+		color: 16777215,
+		drops: {
+			boss: 1,
+			passive: 0,
+			monster: 0
+		}
+	}
+}

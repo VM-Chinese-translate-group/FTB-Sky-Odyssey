@@ -1,0 +1,20 @@
+{
+	title: "介绍",
+	icon: {
+		id: "minecraft:planks",
+		tag: {
+			display: {
+				Name: "介绍"
+			}
+		}
+	},
+	description: [
+		"天空奥德赛的开始",
+		"欢迎来到我的噩梦",
+		"你可以感谢 twitch.tv/button",
+		"你即将坠入地狱"
+	],
+	always_invisible: false,
+	group: 0,
+	default_quest_shape: ""
+}

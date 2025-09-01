@@ -1,0 +1,10 @@
+{
+	title: "资源生成专精",
+	icon: "projecte:collector_mk1",
+	description: [
+		"进一步拓展你的资源生成能力。"
+	],
+	always_invisible: false,
+	group: 0,
+	default_quest_shape: ""
+}

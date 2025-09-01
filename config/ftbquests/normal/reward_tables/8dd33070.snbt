@@ -1,0 +1,92 @@
+{
+	title: "指环",
+	loot_size: 27,
+	hide_tooltip: true,
+	rewards: [{
+		item: {
+			id: "botania:magnetring",
+			tag: {}
+		},
+		weight: 2
+	},
+	{
+		item: "extrautils2:chickenring 1 1",
+		weight: 3
+	},
+	{
+		item: "botania:waterring",
+		weight: 2
+	},
+	{
+		item: "botania:miningring",
+		weight: 2
+	},
+	{
+		item: "botania:reachring",
+		weight: 2
+	},
+	{
+		item: "botania:swapring",
+		weight: 2
+	},
+	{
+		item: "botania:thorring",
+		weight: 2
+	},
+	{
+		item: "botania:odinring",
+		weight: 2
+	},
+	{
+		item: "botania:lokiring",
+		weight: 2
+	},
+	{
+		item: {
+			id: "botania:magnetringgreater",
+			tag: {}
+		}
+	},
+	{
+		item: "botania:dodgering"
+	},
+	{
+		item: {
+			id: "actuallyadditions:magnet_ring_bauble",
+			tag: {
+				Energy: 0
+			}
+		},
+		weight: 4
+	},
+	{
+		item: "actuallyadditions:potion_ring_advanced_bauble"
+	},
+	{
+		item: "actuallyadditions:potion_ring_advanced_bauble 1 1"
+	},
+	{
+		item: "actuallyadditions:potion_ring_advanced_bauble 1 2"
+	},
+	{
+		item: "actuallyadditions:potion_ring_advanced_bauble 1 3"
+	},
+	{
+		item: "actuallyadditions:potion_ring_advanced_bauble 1 4"
+	},
+	{
+		item: "actuallyadditions:potion_ring_advanced_bauble 1 5"
+	},
+	{
+		item: "actuallyadditions:potion_ring_advanced_bauble 1 6"
+	},
+	{
+		item: "actuallyadditions:potion_ring_advanced_bauble 1 7"
+	},
+	{
+		item: "actuallyadditions:potion_ring_advanced_bauble 1 8"
+	},
+	{
+		item: "minecraft:clay_ball"
+	}]
+}

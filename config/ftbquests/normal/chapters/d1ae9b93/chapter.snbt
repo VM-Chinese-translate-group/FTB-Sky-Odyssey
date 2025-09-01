@@ -1,0 +1,15 @@
+{
+	title: "资源生成",
+	icon: {
+		id: "roost:chicken",
+		tag: {
+			Chicken: "minecraft:chicken"
+		}
+	},
+	description: [
+		"开始为接下来的冒险收集资源。"
+	],
+	always_invisible: false,
+	group: 0,
+	default_quest_shape: ""
+}

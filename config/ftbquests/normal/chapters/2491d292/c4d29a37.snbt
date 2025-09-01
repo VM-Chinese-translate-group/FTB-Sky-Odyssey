@@ -1,0 +1,21 @@
+{
+	title: "能源专精",
+	icon: "ic2:te 1 22",
+	x: -7.0d,
+	y: 1.0d,
+	shape: "rsquare",
+	description: "完成能源专精章节",
+	dependencies: [
+		"22bf2391"
+	],
+	rewards: [{
+		uid: "b09cc054",
+		type: "loot",
+		table: 23
+	},
+	{
+		uid: "c58009e2",
+		type: "item",
+		item: "techreborn:assembling_machine"
+	}]
+}

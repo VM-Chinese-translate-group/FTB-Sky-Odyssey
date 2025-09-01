@@ -1,0 +1,134 @@
+{
+	title: "工具1",
+	loot_size: 27,
+	hide_tooltip: true,
+	rewards: [{
+		item: {
+			ForgeCaps: {
+				Parent: {
+					Size: 9,
+					Items: []
+				}
+			},
+			id: "draconicevolution:wyvern_pick",
+			tag: {
+				Energy: 4000000
+			}
+		}
+	},
+	{
+		item: {
+			ForgeCaps: {
+				Parent: {
+					Size: 9,
+					Items: []
+				}
+			},
+			id: "draconicevolution:wyvern_axe",
+			tag: {
+				Energy: 4000000
+			}
+		}
+	},
+	{
+		item: "techreborn:bronzeaxe",
+		weight: 3
+	},
+	{
+		item: {
+			id: "redstonearsenal:tool.pickaxe_flux",
+			tag: {
+				Energy: 320000
+			}
+		},
+		weight: 2
+	},
+	{
+		item: {
+			id: "redstonearsenal:tool.axe_flux",
+			tag: {
+				Energy: 320000
+			}
+		},
+		weight: 2
+	},
+	{
+		item: "thaumcraft:void_pick",
+		weight: 2
+	},
+	{
+		item: "thaumcraft:void_axe",
+		weight: 2
+	},
+	{
+		item: {
+			id: "thaumcraft:elemental_axe",
+			tag: {
+				infench: [{
+					lvl: 1s,
+					id: 2s
+				},
+				{
+					lvl: 1s,
+					id: 0s
+				}]
+			}
+		}
+	},
+	{
+		item: {
+			id: "thaumcraft:elemental_pick",
+			tag: {
+				infench: [{
+					lvl: 1s,
+					id: 4s
+				},
+				{
+					lvl: 2s,
+					id: 3s
+				}]
+			}
+		}
+	},
+	{
+		item: {
+			id: "projecte:item.pe_dm_axe",
+			tag: {}
+		}
+	},
+	{
+		item: {
+			id: "bloodmagic:bound_pickaxe",
+			tag: {
+				Unbreakable: 1b
+			}
+		}
+	},
+	{
+		item: {
+			id: "bloodmagic:bound_axe",
+			tag: {
+				Unbreakable: 1b
+			}
+		}
+	},
+	{
+		item: {
+			id: "projecte:item.pe_dm_axe",
+			tag: {}
+		}
+	},
+	{
+		item: "mysticalagradditions:superium_paxel"
+	},
+	{
+		item: "botania:manasteelaxe"
+	},
+	{
+		item: "botania:manasteelpick",
+		weight: 3
+	},
+	{
+		item: "minecraft:carrot_on_a_stick"
+	}]
+}

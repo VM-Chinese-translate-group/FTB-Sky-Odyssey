@@ -1,0 +1,130 @@
+{
+	title: "更多能源",
+	loot_size: 27,
+	hide_tooltip: true,
+	rewards: [{
+		item: "ic2:te 1 4",
+		count: 4
+	},
+	{
+		item: {
+			id: "extrautils2:machine",
+			tag: {
+				Type: "extrautils2:generator_netherstar"
+			}
+		},
+		count: 4
+	},
+	{
+		item: "immersiveengineering:metal_device1 1 2"
+	},
+	{
+		item: {
+			id: "thermalexpansion:dynamo",
+			tag: {
+				RSControl: 0b,
+				Facing: 1b,
+				Energy: 0,
+				Level: 0b
+			}
+		},
+		count: 4
+	},
+	{
+		item: {
+			id: "thermalexpansion:dynamo",
+			tag: {
+				RSControl: 0b,
+				Facing: 1b,
+				Energy: 0,
+				Level: 0b
+			},
+			Damage: 1s
+		},
+		count: 4
+	},
+	{
+		item: {
+			id: "thermalexpansion:dynamo",
+			tag: {
+				RSControl: 0b,
+				Facing: 1b,
+				Energy: 0,
+				Level: 0b
+			},
+			Damage: 2s
+		},
+		count: 4
+	},
+	{
+		item: {
+			id: "thermalexpansion:dynamo",
+			tag: {
+				RSControl: 0b,
+				Facing: 1b,
+				Energy: 0,
+				Level: 0b
+			},
+			Damage: 4s
+		},
+		count: 4
+	},
+	{
+		item: {
+			id: "thermalexpansion:dynamo",
+			tag: {
+				RSControl: 0b,
+				Facing: 1b,
+				Energy: 0,
+				Level: 0b
+			},
+			Damage: 5s
+		},
+		count: 4
+	},
+	{
+		item: "industrialforegoing:petrified_fuel_generator"
+	},
+	{
+		item: "industrialforegoing:biofuel_generator"
+	},
+	{
+		item: "techreborn:solar_panel 1 1",
+		count: 4
+	},
+	{
+		item: "techreborn:solar_panel 1 2",
+		count: 3
+	},
+	{
+		item: "techreborn:solar_panel 1 2",
+		count: 3
+	},
+	{
+		item: "techreborn:solar_panel 1 3",
+		count: 2
+	},
+	{
+		item: "techreborn:solar_panel 1 4",
+		weight: 2
+	},
+	{
+		item: "actuallyadditions:block_furnace_solar",
+		count: 4
+	},
+	{
+		item: "ic2:te 1 22"
+	},
+	{
+		item: "ic2:te 1 14"
+	},
+	{
+		item: "ic2:te 1 6"
+	},
+	{
+		item: "compactsolars:compact_solar_block 1 1"
+	},
+	{
+		item: "compactsolars:compact_solar_block 1 2"
+	}]
+}

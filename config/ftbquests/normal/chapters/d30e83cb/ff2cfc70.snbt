@@ -1,0 +1,17 @@
+{
+	x: -1.0d,
+	y: 2.0d,
+	description: "纪念 Slayter 先生",
+	tasks: [{
+		uid: "37b53e93",
+		type: "item",
+		items: [{
+			item: "bloodmagic:slate 1 4"
+		}]
+	}],
+	rewards: [{
+		uid: "45e0ae62",
+		type: "item",
+		item: "hatchery:chickenmanure"
+	}]
+}

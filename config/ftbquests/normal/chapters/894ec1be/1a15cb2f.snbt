@@ -1,0 +1,27 @@
+{
+	x: 4.0d,
+	y: -6.0d,
+	description: "任务可接受列出的任意物品",
+	tasks: [{
+		uid: "13cd5216",
+		type: "item",
+		title: "Coal Generator",
+		items: [{
+			item: "actuallyadditions:block_coal_generator"
+		},
+		{
+			item: "rftools:coalgenerator"
+		},
+		{
+			item: "ic2:te 1 3"
+		},
+		{
+			item: "enderio:block_simple_stirling_generator"
+		}]
+	}],
+	rewards: [{
+		uid: "d8ecd3f9",
+		type: "random",
+		table: 28
+	}]
+}

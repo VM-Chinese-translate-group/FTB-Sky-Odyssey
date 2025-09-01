@@ -1,0 +1,144 @@
+{
+	title: "升级",
+	loot_size: 1,
+	rewards: [{
+		item: "thermalfoundation:upgrade"
+	},
+	{
+		item: "thermalfoundation:upgrade 1 1"
+	},
+	{
+		item: "thermalfoundation:upgrade 1 2"
+	},
+	{
+		item: "thermalfoundation:upgrade 1 3"
+	},
+	{
+		item: "extrautils2:ingredients 1 6"
+	},
+	{
+		item: "extrautils2:ingredients 1 7"
+	},
+	{
+		item: "extrautils2:ingredients 1 8"
+	},
+	{
+		item: "extrautils2:ingredients 1 15"
+	},
+	{
+		item: "extrautils2:ingredients 1 16"
+	},
+	{
+		item: "hatchery:speed_upgrade"
+	},
+	{
+		item: "hatchery:speed_upgrade 1 1"
+	},
+	{
+		item: "hatchery:speed_upgrade 1 2"
+	},
+	{
+		item: "storagedrawers:upgrade_storage 1 3"
+	},
+	{
+		item: "storagedrawers:upgrade_storage 1 4",
+		count: 2
+	},
+	{
+		item: "storagedrawers:upgrade_status 1 1"
+	},
+	{
+		item: "actuallyadditions:item_chest_to_crate_upgrade"
+	},
+	{
+		item: "actuallyadditions:item_small_to_medium_crate_upgrade"
+	},
+	{
+		item: "enderio:item_extract_speed_upgrade"
+	},
+	{
+		item: "enderio:item_rs_crafting_upgrade"
+	},
+	{
+		item: "thermalexpansion:augment 1 128"
+	},
+	{
+		item: "thermalexpansion:augment 1 129"
+	},
+	{
+		item: "thermalexpansion:augment 1 288"
+	},
+	{
+		item: "thermalexpansion:augment 1 337"
+	},
+	{
+		item: "thermalexpansion:augment 1 400"
+	},
+	{
+		item: "thermalexpansion:augment 1 433"
+	},
+	{
+		item: "thermalexpansion:augment 1 448"
+	},
+	{
+		item: "thermalexpansion:augment 1 513"
+	},
+	{
+		item: "thermalexpansion:augment 1 672"
+	},
+	{
+		item: "thermalexpansion:augment 1 720"
+	},
+	{
+		item: "teslacorelib:energy_tier1",
+		count: 2
+	},
+	{
+		item: "teslacorelib:speed_tier1",
+		count: 2
+	},
+	{
+		item: "teslacorelib:energy_tier2",
+		count: 2
+	},
+	{
+		item: {
+			id: "techreborn:dynamiccell",
+			tag: {
+				Fluid: {
+					FluidName: "ic2superheated_steam",
+					Amount: 1000
+				}
+			}
+		}
+	},
+	{
+		item: "enderio:item_basic_capacitor"
+	},
+	{
+		item: "enderio:item_basic_capacitor 1 1"
+	},
+	{
+		item: "enderio:item_basic_capacitor 1 2"
+	},
+	{
+		item: "teslacorelib:speed_tier2"
+	},
+	{
+		item: {
+			ForgeCaps: {
+				Parent: {}
+			},
+			id: "yabba:upgrade_star_tier"
+		}
+	}],
+	loot_crate: {
+		string_id: "upgrades",
+		color: 16777215,
+		drops: {
+			boss: 0,
+			passive: 0,
+			monster: 0
+		}
+	}
+}

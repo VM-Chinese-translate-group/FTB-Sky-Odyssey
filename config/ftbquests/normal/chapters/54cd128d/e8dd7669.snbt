@@ -1,0 +1,29 @@
+{
+	title: "进入 X 维度",
+	x: -1.0d,
+	y: 0.0d,
+	dependencies: [
+		"279f17ff",
+		"f278b6f9",
+		"fc2fc72c",
+		"68b8fb5b",
+		"3a3369f0",
+		"8240b9b4",
+		"0cc94cff",
+		"ad8853e0",
+		"8854d45d",
+		"f325738c",
+		"16a5d82f",
+		"e125b099"
+	],
+	tasks: [{
+		uid: "8f5bb024",
+		type: "dimension",
+		dim: 5
+	}],
+	rewards: [{
+		uid: "73696219",
+		type: "item",
+		item: "projecte:item.pe_tome"
+	}]
+}

@@ -1,0 +1,28 @@
+{
+	title: "都是黏土",
+	loot_size: 27,
+	hide_tooltip: true,
+	rewards: [{
+		item: "minecraft:clay"
+	},
+	{
+		item: "minecraft:clay_ball"
+	},
+	{
+		item: "ic2:dust 1 1"
+	},
+	{
+		item: "deepmoblearning:polymer_clay"
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:claychicken",
+				Gain: 1,
+				Strength: 1
+			}
+		}
+	}]
+}

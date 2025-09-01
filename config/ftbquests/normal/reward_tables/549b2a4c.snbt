@@ -1,0 +1,78 @@
+{
+	title: "技术突破",
+	loot_size: 27,
+	hide_tooltip: true,
+	rewards: [{
+		item: "draconicevolution:entity_detector 1 1"
+	},
+	{
+		item: "draconicevolution:celestial_manipulator"
+	},
+	{
+		item: "draconicevolution:grinder"
+	},
+	{
+		item: {
+			id: "draconicevolution:draconium_chest",
+			tag: {
+				ChestColour: 6553750
+			}
+		}
+	},
+	{
+		item: "draconicevolution:chaos_shard"
+	},
+	{
+		item: "draconicevolution:energy_infuser"
+	},
+	{
+		item: "draconicevolution:nugget 1 1"
+	},
+	{
+		item: "draconicevolution:nugget"
+	},
+	{
+		item: "draconicevolution:dragon_heart"
+	},
+	{
+		item: "draconicevolution:energy_crystal 1 3"
+	},
+	{
+		item: "draconicevolution:energy_crystal 1 4"
+	},
+	{
+		item: "draconicevolution:energy_crystal 1 5"
+	},
+	{
+		item: "extrautils2:user"
+	},
+	{
+		item: "extrautils2:rainbowgenerator"
+	},
+	{
+		item: "extrautils2:lawsword"
+	},
+	{
+		item: "industrialforegoing:petrified_fuel_generator",
+		count: 4
+	},
+	{
+		item: {
+			id: "simplyjetpacks:itemjetpack",
+			tag: {
+				Energy: 0,
+				JetpackParticleType: 0
+			},
+			Damage: 13s
+		}
+	},
+	{
+		item: "quantumstorage:quantum_battery"
+	},
+	{
+		item: "quantumstorage:quantum_storage_unit"
+	},
+	{
+		item: "quantumstorage:quantum_bag"
+	}]
+}

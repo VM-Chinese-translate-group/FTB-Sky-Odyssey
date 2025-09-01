@@ -1,0 +1,152 @@
+{
+	title: "植物魔法饰品",
+	loot_size: 27,
+	hide_tooltip: true,
+	rewards: [{
+		item: {
+			id: "botania:icependant",
+			tag: {}
+		}
+	},
+	{
+		item: {
+			id: "botania:lavapendant",
+			tag: {}
+		}
+	},
+	{
+		item: {
+			id: "botania:superlavapendant",
+			tag: {}
+		}
+	},
+	{
+		item: {
+			id: "botania:bloodpendant",
+			tag: {}
+		}
+	},
+	{
+		item: {
+			id: "botania:bloodpendant",
+			tag: {
+				brewKey: "speed"
+			}
+		}
+	},
+	{
+		item: {
+			id: "botania:bloodpendant",
+			tag: {
+				brewKey: "strength"
+			}
+		}
+	},
+	{
+		item: {
+			id: "botania:bloodpendant",
+			tag: {
+				brewKey: "haste"
+			}
+		}
+	},
+	{
+		item: {
+			id: "botania:bloodpendant",
+			tag: {
+				brewKey: "jumpBoost"
+			}
+		}
+	},
+	{
+		item: {
+			id: "botania:bloodpendant",
+			tag: {
+				brewKey: "regen"
+			}
+		}
+	},
+	{
+		item: {
+			id: "botania:bloodpendant",
+			tag: {
+				brewKey: "regenWeak"
+			}
+		}
+	},
+	{
+		item: {
+			id: "botania:bloodpendant",
+			tag: {
+				brewKey: "resistance"
+			}
+		}
+	},
+	{
+		item: {
+			id: "botania:bloodpendant",
+			tag: {
+				brewKey: "fireResistance"
+			}
+		}
+	},
+	{
+		item: {
+			id: "botania:bloodpendant",
+			tag: {
+				brewKey: "waterBreathing"
+			}
+		}
+	},
+	{
+		item: {
+			id: "botania:bloodpendant",
+			tag: {
+				brewKey: "nightVision"
+			}
+		}
+	},
+	{
+		item: {
+			id: "botania:bloodpendant",
+			tag: {
+				brewKey: "soulCross"
+			}
+		}
+	},
+	{
+		item: {
+			id: "botania:bloodpendant",
+			tag: {
+				brewKey: "emptiness"
+			}
+		}
+	},
+	{
+		item: {
+			id: "botania:bloodpendant",
+			tag: {
+				brewKey: "featherFeet"
+			}
+		}
+	},
+	{
+		item: {
+			id: "botania:bloodpendant",
+			tag: {
+				brewKey: "bloodthirst"
+			}
+		}
+	},
+	{
+		item: {
+			id: "botania:bloodpendant",
+			tag: {
+				brewKey: "allure"
+			}
+		}
+	},
+	{
+		item: "minecraft:clay_ball"
+	}]
+}

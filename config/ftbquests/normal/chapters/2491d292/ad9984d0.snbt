@@ -1,0 +1,16 @@
+{
+	title: "流体专精",
+	icon: "minecraft:water_bucket",
+	x: -11.0d,
+	y: 1.0d,
+	shape: "rsquare",
+	description: "完成流体专精章节",
+	dependencies: [
+		"a7e3db3b"
+	],
+	rewards: [{
+		uid: "f40159a7",
+		type: "loot",
+		table: 23
+	}]
+}

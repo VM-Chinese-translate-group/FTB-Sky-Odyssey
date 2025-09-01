@@ -1,0 +1,52 @@
+{
+	title: "黏土",
+	loot_size: 27,
+	hide_tooltip: true,
+	rewards: [{
+		item: "minecraft:clay"
+	},
+	{
+		item: "minecraft:clay",
+		count: 2
+	},
+	{
+		item: "minecraft:clay",
+		count: 4
+	},
+	{
+		item: "minecraft:clay",
+		count: 8
+	},
+	{
+		item: "minecraft:clay",
+		count: 16
+	},
+	{
+		item: "minecraft:clay",
+		count: 32
+	},
+	{
+		item: "minecraft:clay",
+		count: 64
+	},
+	{
+		item: "minecraft:clay",
+		count: 3
+	},
+	{
+		item: "minecraft:clay",
+		count: 6
+	},
+	{
+		item: "minecraft:clay",
+		count: 12
+	},
+	{
+		item: "minecraft:clay",
+		count: 24
+	},
+	{
+		item: "minecraft:clay",
+		count: 48
+	}]
+}

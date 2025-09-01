@@ -1,0 +1,10 @@
+{
+	title: "存储专精",
+	icon: "refinedstorage:disk_drive",
+	description: [
+		"你将选择哪种存储方案？"
+	],
+	always_invisible: false,
+	group: 0,
+	default_quest_shape: ""
+}

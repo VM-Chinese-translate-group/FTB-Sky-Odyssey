@@ -1,0 +1,16 @@
+{
+	title: "资源生成专精",
+	icon: "projecte:collector_mk1",
+	x: -5.0d,
+	y: 0.0d,
+	shape: "rsquare",
+	description: "完成资源生成专精章节",
+	dependencies: [
+		"dc2c9aa8"
+	],
+	rewards: [{
+		uid: "2ee09470",
+		type: "loot",
+		table: 23
+	}]
+}

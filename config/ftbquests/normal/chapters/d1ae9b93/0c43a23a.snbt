@@ -1,0 +1,17 @@
+{
+	title: "究极的精华！",
+	x: -4.0d,
+	y: -11.0d,
+	tasks: [{
+		uid: "17a05061",
+		type: "item",
+		items: [{
+			item: "mysticalagradditions:tier6_inferium_seeds"
+		}]
+	}],
+	rewards: [{
+		uid: "61ad8f32",
+		type: "random",
+		table: 23
+	}]
+}

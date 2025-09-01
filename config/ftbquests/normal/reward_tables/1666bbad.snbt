@@ -1,0 +1,214 @@
+{
+	title: "普通",
+	loot_size: 1,
+	hide_tooltip: true,
+	rewards: [{
+		item: "chickens:colored_egg 1 1"
+	},
+	{
+		item: "minecraft:egg"
+	},
+	{
+		item: "minecraft:bone"
+	},
+	{
+		item: "minecraft:slime_ball",
+		count: 2
+	},
+	{
+		item: "minecraft:paper"
+	},
+	{
+		item: "minecraft:reeds"
+	},
+	{
+		item: "minecraft:melon"
+	},
+	{
+		item: "minecraft:beetroot"
+	},
+	{
+		item: "minecraft:carrot"
+	},
+	{
+		item: "minecraft:porkchop"
+	},
+	{
+		item: "minecraft:fish"
+	},
+	{
+		item: "minecraft:beef",
+		count: 2
+	},
+	{
+		item: "minecraft:chicken"
+	},
+	{
+		item: "minecraft:potato"
+	},
+	{
+		item: "minecraft:mutton"
+	},
+	{
+		item: "minecraft:rabbit"
+	},
+	{
+		item: "minecraft:spider_eye"
+	},
+	{
+		item: "minecraft:sugar",
+		count: 2
+	},
+	{
+		item: "minecraft:sapling 1 2"
+	},
+	{
+		item: "minecraft:sapling 1 3"
+	},
+	{
+		item: "minecraft:sapling 1 4"
+	},
+	{
+		item: "minecraft:sapling 1 5"
+	},
+	{
+		item: "ic2:sapling"
+	},
+	{
+		item: "thaumcraft:sapling_silverwood"
+	},
+	{
+		item: "minecraft:wheat_seeds"
+	},
+	{
+		item: "minecraft:pumpkin_seeds"
+	},
+	{
+		item: "minecraft:melon_seeds"
+	},
+	{
+		item: "minecraft:beetroot_seeds"
+	},
+	{
+		item: "minecraft:nether_wart"
+	},
+	{
+		item: "minecraft:fermented_spider_eye"
+	},
+	{
+		item: "actuallyadditions:item_coffee_seed"
+	},
+	{
+		item: "mysticalagriculture:dirt_seeds"
+	},
+	{
+		item: "mysticalagriculture:nature_seeds"
+	},
+	{
+		item: "actuallyadditions:item_rice_seed"
+	},
+	{
+		item: "actuallyadditions:item_canola_seed"
+	},
+	{
+		item: "actuallyadditions:item_flax_seed"
+	},
+	{
+		item: "chickens:colored_egg 1 2"
+	},
+	{
+		item: "chickens:colored_egg 1 3"
+	},
+	{
+		item: "chickens:colored_egg 1 4"
+	},
+	{
+		item: "chickens:colored_egg 1 5"
+	},
+	{
+		item: "chickens:colored_egg 1 6"
+	},
+	{
+		item: "chickens:colored_egg 1 7"
+	},
+	{
+		item: "chickens:colored_egg 1 14"
+	},
+	{
+		item: "chickens:colored_egg 1 13"
+	},
+	{
+		item: "chickens:colored_egg 1 12"
+	},
+	{
+		item: "chickens:colored_egg 1 11"
+	},
+	{
+		item: "chickens:colored_egg 1 10"
+	},
+	{
+		item: "chickens:colored_egg 1 9"
+	},
+	{
+		item: "chickens:colored_egg 1 8"
+	},
+	{
+		item: "botania:animatedtorch"
+	},
+	{
+		item: "minecraft:redstone_torch"
+	},
+	{
+		item: "minecraft:torch"
+	},
+	{
+		item: "minecraft:coal 1 1"
+	},
+	{
+		item: "minecraft:fence"
+	},
+	{
+		item: "minecraft:waterlily"
+	},
+	{
+		item: "minecraft:vine"
+	},
+	{
+		item: "minecraft:coal_block"
+	},
+	{
+		item: "minecraft:coal"
+	},
+	{
+		item: "actuallyadditions:item_misc 1 10"
+	},
+	{
+		item: "actuallyadditions:item_misc 1 11"
+	},
+	{
+		item: "minecraft:snowball"
+	},
+	{
+		item: {
+			id: "chesttransporter:chesttransporter",
+			tag: {}
+		}
+	},
+	{
+		item: {
+			id: "thermalexpansion:satchel",
+			tag: {
+				Accessible: 1b
+			}
+		}
+	}],
+	loot_crate: {
+		string_id: "common",
+		color: 9607578,
+		drops: {
+			boss: 0,
+			passive: 1000,
+			monster: 800
+		}
+	}
+}

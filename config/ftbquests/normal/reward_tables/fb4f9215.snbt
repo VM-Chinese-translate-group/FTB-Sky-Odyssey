@@ -1,0 +1,130 @@
+{
+	title: "武器",
+	loot_size: 27,
+	hide_tooltip: true,
+	rewards: [{
+		item: {
+			id: "draconicevolution:wyvern_sword",
+			tag: {}
+		}
+	},
+	{
+		item: {
+			id: "draconicevolution:draconic_sword",
+			tag: {}
+		}
+	},
+	{
+		item: {
+			id: "projecte:item.pe_rm_sword",
+			tag: {}
+		}
+	},
+	{
+		item: {
+			id: "projecte:item.pe_dm_sword",
+			tag: {}
+		}
+	},
+	{
+		item: {
+			id: "redstonearsenal:tool.sword_flux",
+			tag: {
+				Energy: 320000
+			}
+		}
+	},
+	{
+		item: "thaumcraft:void_sword"
+	},
+	{
+		item: "thaumcraft:void_sword"
+	},
+	{
+		item: {
+			id: "bloodmagic:sentient_bow",
+			tag: {}
+		}
+	},
+	{
+		item: {
+			id: "draconicevolution:wyvern_bow",
+			tag: {}
+		}
+	},
+	{
+		item: {
+			id: "draconicevolution:draconic_bow",
+			tag: {}
+		}
+	},
+	{
+		item: {
+			id: "draconicevolution:wyvern_bow",
+			tag: {}
+		}
+	},
+	{
+		item: "mysticalagriculture:superium_bow"
+	},
+	{
+		item: {
+			id: "mysticalagriculture:supremium_bow",
+			tag: {}
+		}
+	},
+	{
+		item: {
+			id: "redstonearsenal:tool.bow_flux",
+			tag: {
+				Energy: 320000
+			}
+		}
+	},
+	{
+		item: "thermalfoundation:tool.bow_electrum"
+	},
+	{
+		item: "thermalfoundation:tool.bow_bronze"
+	},
+	{
+		item: "extrautils2:lawsword"
+	},
+	{
+		item: "extrautils2:compoundbow"
+	},
+	{
+		item: "botania:thundersword"
+	},
+	{
+		item: {
+			id: "matteroverdrive:plasma_shotgun",
+			tag: {
+				energy: {
+					maxReceive: 128,
+					maxExtract: 128,
+					energy: 32000,
+					capacity: 32000
+				}
+			},
+			Count: 1b
+		}
+	},
+	{
+		item: {
+			id: "matteroverdrive:phaser_rifle",
+			tag: {
+				energy: {
+					maxReceive: 128,
+					maxExtract: 128,
+					energy: 32000,
+					capacity: 32000
+				}
+			},
+			Count: 1b
+		}
+	},
+	{
+		item: "minecraft:sign"
+	}]
+}

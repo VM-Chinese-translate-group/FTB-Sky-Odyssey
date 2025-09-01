@@ -1,0 +1,16 @@
+{
+	title: "存储专精",
+	icon: "appliedenergistics2:drive",
+	x: -3.0d,
+	y: -1.0d,
+	shape: "rsquare",
+	description: "完成存储专精章节",
+	dependencies: [
+		"94f242d2"
+	],
+	rewards: [{
+		uid: "329dea54",
+		type: "loot",
+		table: 23
+	}]
+}

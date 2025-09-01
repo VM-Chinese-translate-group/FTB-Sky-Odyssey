@@ -1,0 +1,84 @@
+{
+	title: "介绍",
+	loot_size: 27,
+	hide_tooltip: true,
+	rewards: [{
+		item: "torchmaster:mega_torch"
+	},
+	{
+		item: "mysticalagriculture:supremium_furnace"
+	},
+	{
+		item: "betterbuilderswands:wandunbreakable"
+	},
+	{
+		item: "actuallyadditions:diamond_paxel"
+	},
+	{
+		item: {
+			id: "actuallyadditions:magnet_ring_bauble",
+			tag: {
+				Energy: 200000
+			}
+		}
+	},
+	{
+		item: "extrautils2:user"
+	},
+	{
+		item: "projecte:alchemical_chest"
+	},
+	{
+		item: {
+			id: "exchangers:reinforced_exchanger",
+			tag: {
+				exmode: 0,
+				forceDropItems: 0b,
+				Energy: 1000000,
+				range: 0,
+				blockstate: {
+					Name: "minecraft:air"
+				}
+			}
+		}
+	},
+	{
+		item: "ic2:te 1 54"
+	},
+	{
+		item: "quantumstorage:quantum_battery"
+	},
+	{
+		item: {
+			id: "simplyjetpacks:itemjetpack",
+			tag: {
+				Energy: 0,
+				JetpackParticleType: 0
+			},
+			Damage: 12s
+		}
+	},
+	{
+		item: "mob_grinding_utils:saw"
+	},
+	{
+		item: "industrialforegoing:material_stonework_factory"
+	},
+	{
+		item: {
+			id: "roost:chicken",
+			tag: {
+				Growth: 1,
+				Chicken: "chickens:lavachicken",
+				Gain: 1,
+				Strength: 1
+			}
+		},
+		count: 2,
+		weight: 2
+	},
+	{
+		item: "minecraft:clay",
+		count: 64
+	}]
+}

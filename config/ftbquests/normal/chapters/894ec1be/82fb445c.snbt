@@ -1,0 +1,47 @@
+{
+	title: "双倍矿石",
+	x: 4.0d,
+	y: -4.0d,
+	tasks: [{
+		uid: "aed2712d",
+		type: "item",
+		items: [{
+			item: "ic2:te 1 47"
+		},
+		{
+			id: "thermalexpansion:machine",
+			tag: {
+				RSControl: 0b,
+				Facing: 3b,
+				Energy: 0,
+				SideCache: [B;
+					3b,
+					1b,
+					2b,
+					2b,
+					2b,
+					2b
+				],
+				Level: 0b
+			},
+			Damage: 1s
+		},
+		{
+			item: "enderio:block_simple_sag_mill"
+		},
+		{
+			id: "extrautils2:machine",
+			tag: {
+				Type: "extrautils2:crusher"
+			}
+		},
+		{
+			item: "actuallyadditions:block_grinder"
+		}]
+	}],
+	rewards: [{
+		uid: "abef7de4",
+		type: "random",
+		table: 28
+	}]
+}

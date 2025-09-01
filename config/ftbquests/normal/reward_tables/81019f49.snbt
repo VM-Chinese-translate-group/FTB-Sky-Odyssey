@@ -1,0 +1,88 @@
+{
+	title: "神秘农业",
+	loot_size: 27,
+	hide_tooltip: true,
+	rewards: [{
+		item: "mysticalagriculture:yellorium_seeds"
+	},
+	{
+		item: "mysticalagriculture:draconium_seeds"
+	},
+	{
+		item: "mysticalagriculture:iridium_ore_seeds"
+	},
+	{
+		item: "mysticalagriculture:uranium_238_seeds"
+	},
+	{
+		item: "mysticalagriculture:terrasteel_seeds"
+	},
+	{
+		item: "mysticalagriculture:enderium_seeds"
+	},
+	{
+		item: "mysticalagriculture:crafting 1 21"
+	},
+	{
+		item: "mysticalagriculture:crafting 1 20"
+	},
+	{
+		item: "mysticalagriculture:crafting 1 19"
+	},
+	{
+		item: "mysticalagriculture:crafting 1 18"
+	},
+	{
+		item: "mysticalagradditions:tier6_inferium_seeds"
+	},
+	{
+		item: "mysticalagradditions:nether_star_seeds"
+	},
+	{
+		item: "mysticalagradditions:dragon_egg_seeds"
+	},
+	{
+		item: "mysticalagradditions:awakened_draconium_seeds"
+	},
+	{
+		item: "mysticalagradditions:insanium"
+	},
+	{
+		item: "mysticalagriculture:chrome_seeds"
+	},
+	{
+		item: "mysticalagriculture:uranium_seeds"
+	},
+	{
+		item: "mysticalagriculture:titanium_seeds"
+	},
+	{
+		item: "mysticalagriculture:wither_skeleton_seeds"
+	},
+	{
+		item: "mysticalagradditions:special 1 4"
+	},
+	{
+		item: "mysticalagradditions:special 1 1"
+	},
+	{
+		item: "mysticalagradditions:special"
+	},
+	{
+		item: "mysticalagriculture:growth_accelerator",
+		count: 64
+	},
+	{
+		item: "thaumcraft:lamp_growth",
+		count: 64
+	},
+	{
+		item: "mysticalagriculture:tier5_inferium_seeds"
+	},
+	{
+		item: "mysticalagriculture:emerald_seeds"
+	},
+	{
+		item: "mysticalagriculture:diamond_seeds"
+	}]
+}
